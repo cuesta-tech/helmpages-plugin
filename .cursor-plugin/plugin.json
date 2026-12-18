@@ -1,0 +1,32 @@
+{
+  "name": "helmpages",
+  "displayName": "Helmpages",
+  "version": "1.0.0",
+  "description": "Manage your Helmpages website via remote MCP: read pages and business details, make draft edits with previews, manage bookings and newsletters, and confirm publishing on helmpages.com.",
+  "author": {
+    "name": "Noesis Technologies L.L.C-FZ",
+    "email": "support@helmpages.com",
+    "url": "https://helmpages.com"
+  },
+  "homepage": "https://helmpages.com/en/agent-ready",
+  "repository": "https://github.com/cuesta-tech/helmpages-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "helmpages",
+    "website",
+    "small-business",
+    "editing",
+    "publishing",
+    "booking",
+    "mcp"
+  ],
+  "category": "productivity",
+  "tags": [
+    "helmpages",
+    "website",
+    "mcp",
+    "small-business"
+  ],
+  "mcpServers": "./mcp.json"
+}

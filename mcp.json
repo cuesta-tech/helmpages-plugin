@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helmpages": {
+      "type": "http",
+      "url": "https://helmpages.com/mcp"
+    }
+  }
+}
